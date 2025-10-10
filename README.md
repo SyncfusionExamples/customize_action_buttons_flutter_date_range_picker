@@ -1,4 +1,4 @@
-# customize_action_buttons_flutter_date_range_picker
+# Customize action  buttons Flutter Date Range Picker
  
 This repository contains a sample project that demonstrates how to customize the action buttons in Syncfusion® Flutter DateRangePicker (SfDateRangePicker).
  
